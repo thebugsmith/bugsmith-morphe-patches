@@ -93,7 +93,7 @@ val pingoLoginManifestPatch = resourcePatch(
             name = "Pingo",
             apkFileType = ApkFileType.APKM,
             appIconColor = 0xFFFFFF,
-            targets = listOf(AppTarget(version = "5.4.8"))
+            targets = listOf(AppTarget(version = "5.4.10"))
         )
     )
     execute {
@@ -146,7 +146,7 @@ val pingoGoogleLoginPatch = bytecodePatch(
             name = "Pingo",
             apkFileType = ApkFileType.APKM,
             appIconColor = 0xFFFFFF,
-            targets = listOf(AppTarget(version = "5.4.8"))
+            targets = listOf(AppTarget(version = "5.4.10"))
         )
     )
     dependsOn(pingoLoginManifestPatch)
