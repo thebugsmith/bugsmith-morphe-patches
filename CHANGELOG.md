@@ -1,3 +1,14 @@
+## [1.2.0](https://github.com/thebugsmith/bugsmith-morphe-patches/compare/v1.1.0...v1.2.0) (2026-12-02)
+
+### ✨ New Features
+
+* **Pingo:** Enable the Google login patches by default ([7443b35](https://github.com/thebugsmith/bugsmith-morphe-patches/commit/7443b3546db0c242fce670039448313a39aff20f))
+
+### 🐛 Bug Fixes
+
+* **build:** Keep the wrapper on a Gradle version the plugin supports ([a1f60aa](https://github.com/thebugsmith/bugsmith-morphe-patches/commit/a1f60aae9488c231a0d4bf3bf175739f9c27f78c))
+* **build:** Return semantic-release to 25 so releases can run again ([baa70d2](https://github.com/thebugsmith/bugsmith-morphe-patches/commit/baa70d288838874c4a019ef4627bbb5fd6c37d10))
+
 ## [1.2.0-dev.1](https://github.com/thebugsmith/bugsmith-morphe-patches/compare/v1.1.0...v1.2.0-dev.1) (2026-12-02)
 
 ### ✨ New Features
