@@ -1,3 +1,9 @@
+## [1.2.2-dev.1](https://github.com/thebugsmith/bugsmith-morphe-patches/compare/v1.2.1...v1.2.2-dev.1) (2026-12-02)
+
+### 🐛 Bug Fixes
+
+* **issue-template:** Point the duplicate search at this repository ([a5bbdfe](https://github.com/thebugsmith/bugsmith-morphe-patches/commit/a5bbdfe93bfc8274473e0123a86e4c7f24599335))
+
 ## [1.2.1](https://github.com/thebugsmith/bugsmith-morphe-patches/compare/v1.2.0...v1.2.1) (2026-12-02)
 
 ### 🚀 Updated App Support
