@@ -1,6 +1,6 @@
 {
   "NOTE": "Do NOT manually edit this file. This file is automatically updated when semantic release (release.yml) runs. Manually editing this file can break your releases and break third party tools that use this file.",
-  "version": "1.2.0",
+  "version": "1.2.1-dev.1",
   "patches": [
     {
       "name": "Chessbook local gates",
@@ -45,7 +45,7 @@
           "formFactor": "MOBILE",
           "targets": [
             {
-              "version": "5.4.8",
+              "version": "5.4.10",
               "versionCodes": null,
               "isExperimental": false,
               "minSdk": null,
@@ -72,7 +72,7 @@
           "formFactor": "MOBILE",
           "targets": [
             {
-              "version": "5.4.8",
+              "version": "5.4.10",
               "versionCodes": null,
               "isExperimental": false,
               "minSdk": null,
@@ -99,7 +99,7 @@
           "formFactor": "MOBILE",
           "targets": [
             {
-              "version": "5.4.8",
+              "version": "5.4.10",
               "versionCodes": null,
               "isExperimental": false,
               "minSdk": null,

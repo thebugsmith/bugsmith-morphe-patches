@@ -1,3 +1,9 @@
+## [1.2.1-dev.1](https://github.com/thebugsmith/bugsmith-morphe-patches/compare/v1.2.0...v1.2.1-dev.1) (2026-12-02)
+
+### 🚀 Updated App Support
+
+* **Pingo:** Support Pingo 5.4.10 ([a456d1c](https://github.com/thebugsmith/bugsmith-morphe-patches/commit/a456d1cdbba49c2e70878b9cd8d50bd23d3b489c))
+
 ## [1.2.0](https://github.com/thebugsmith/bugsmith-morphe-patches/compare/v1.1.0...v1.2.0) (2026-12-02)
 
 ### ✨ New Features

@@ -1,7 +1,7 @@
 {
-  "created_at": "2026-12-02T03:55:14",
-  "description": "## [1.2.0](https://github.com/thebugsmith/bugsmith-morphe-patches/compare/v1.1.0...v1.2.0) (2026-12-02)\n\n### ✨ New Features\n\n* **Pingo:** Enable the Google login patches by default ([7443b35](https://github.com/thebugsmith/bugsmith-morphe-patches/commit/7443b3546db0c242fce670039448313a39aff20f))\n\n### 🐛 Bug Fixes\n\n* **build:** Keep the wrapper on a Gradle version the plugin supports ([a1f60aa](https://github.com/thebugsmith/bugsmith-morphe-patches/commit/a1f60aae9488c231a0d4bf3bf175739f9c27f78c))\n* **build:** Return semantic-release to 25 so releases can run again ([baa70d2](https://github.com/thebugsmith/bugsmith-morphe-patches/commit/baa70d288838874c4a019ef4627bbb5fd6c37d10))",
-  "download_url": "https://github.com/thebugsmith/bugsmith-morphe-patches/releases/download/v1.2.0/patches-1.2.0.mpp",
+  "created_at": "2026-12-02T04:01:51",
+  "description": "## [1.2.1-dev.1](https://github.com/thebugsmith/bugsmith-morphe-patches/compare/v1.2.0...v1.2.1-dev.1) (2026-12-02)\n\n### 🚀 Updated App Support\n\n* **Pingo:** Support Pingo 5.4.10 ([a456d1c](https://github.com/thebugsmith/bugsmith-morphe-patches/commit/a456d1cdbba49c2e70878b9cd8d50bd23d3b489c))",
+  "download_url": "https://github.com/thebugsmith/bugsmith-morphe-patches/releases/download/v1.2.1-dev.1/patches-1.2.1-dev.1.mpp",
   "signature_download_url": "",
-  "version": "1.2.0"
+  "version": "1.2.1-dev.1"
 }
