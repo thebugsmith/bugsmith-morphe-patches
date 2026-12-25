@@ -92,7 +92,7 @@ val collegiaRemoveAdsPatch = bytecodePatch(
     description = "Removes the automatic fullscreen popup ads (interstitials and app open) and banner ads by failing " +
         "the AdMob loads; opt-in rewarded ads keep working. Also passes the PairIP local installer check so the " +
         "re-signed build starts without the license dialog.",
-    default = false,
+    default = true,
 ) {
     compatibleWith(
         Compatibility(

@@ -53,7 +53,7 @@ val imposterFullAccessPatch = bytecodePatch(
     name = "Imposter full access",
     description = "Unlocks premium/full access by adding an active premium access level to the Adapty " +
         "profile the app reads, and passes the PairIP local installer check so a patched build starts.",
-    default = false,
+    default = true,
 ) {
     compatibleWith(
         Compatibility(
