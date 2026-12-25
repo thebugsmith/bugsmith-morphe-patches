@@ -7,14 +7,15 @@ Patch source for [Morphe](https://morphe.software), the patcher for Android apps
 ## 🩹 Patches list
 
 <!-- PATCHES_START -->
-> **[v1.3.0](https://github.com/thebugsmith/bugsmith-morphe-patches/releases/tag/v1.3.0)**&nbsp;&nbsp;&middot;&nbsp;&nbsp;`main`&nbsp;&nbsp;&middot;&nbsp;&nbsp;**6 patches** across **3 apps**&nbsp;&nbsp;&middot;&nbsp;&nbsp;[Full details](PATCHES.md)
+> **[v1.4.0](https://github.com/thebugsmith/bugsmith-morphe-patches/releases/tag/v1.4.0)**&nbsp;&nbsp;&middot;&nbsp;&nbsp;`main`&nbsp;&nbsp;&middot;&nbsp;&nbsp;**7 patches** across **4 apps**&nbsp;&nbsp;&middot;&nbsp;&nbsp;[Full details](PATCHES.md)
 
 | # | App | Patches | Version | Package |
 |---|---|---|---|---|
 | 1 | [**Chessbook**](PATCHES.md#chessbook-comchessbookandroid) | 1 | `1.3.54` | [`com.chessbook.android`](https://play.google.com/store/apps/details?id=com.chessbook.android) |
 | 2 | [**Collegia**](PATCHES.md#collegia-comanonymousalienscu) | 1 | `16.046` | [`com.anonymousaliens.cu`](https://play.google.com/store/apps/details?id=com.anonymousaliens.cu) |
-| 3 | [**Pingo**](PATCHES.md#pingo-compicoailanguageappandroid) | 3 | `5.4.10` | [`com.picoai.languageapp.android`](https://play.google.com/store/apps/details?id=com.picoai.languageapp.android) |
-| 4 | [**Universal**](PATCHES.md#universal) | 1 | — | — |
+| 3 | [**Imposter**](PATCHES.md#imposter-comsokakimposter) | 1 | `1.0.41` | [`com.sokak.imposter`](https://play.google.com/store/apps/details?id=com.sokak.imposter) |
+| 4 | [**Pingo**](PATCHES.md#pingo-compicoailanguageappandroid) | 3 | `5.4.10` | [`com.picoai.languageapp.android`](https://play.google.com/store/apps/details?id=com.picoai.languageapp.android) |
+| 5 | [**Universal**](PATCHES.md#universal) | 1 | — | — |
 <!-- PATCHES_END -->
 
 ### Patch details
