@@ -1,3 +1,9 @@
+## [1.4.1](https://github.com/thebugsmith/bugsmith-morphe-patches/compare/v1.4.0...v1.4.1) (2026-12-25)
+
+### 🐛 Bug Fixes
+
+* enable app patches by default ([504dc21](https://github.com/thebugsmith/bugsmith-morphe-patches/commit/504dc21b577f250825a94c09aa6d5c36139e748c))
+
 ## [1.4.1-dev.1](https://github.com/thebugsmith/bugsmith-morphe-patches/compare/v1.4.0...v1.4.1-dev.1) (2026-12-25)
 
 ### 🐛 Bug Fixes
