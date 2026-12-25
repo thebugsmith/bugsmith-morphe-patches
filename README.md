@@ -7,7 +7,7 @@ Patch source for [Morphe](https://morphe.software), the patcher for Android apps
 ## Supported apps
 
 <!-- PATCHES_START EXPANDED -->
-> **[v1.2.2-dev.1](https://github.com/thebugsmith/bugsmith-morphe-patches/releases/tag/v1.2.2-dev.1)**&nbsp;&nbsp;•&nbsp;&nbsp;`dev`&nbsp;&nbsp;•&nbsp;&nbsp;5 patches total
+> **[v1.3.0-dev.1](https://github.com/thebugsmith/bugsmith-morphe-patches/releases/tag/v1.3.0-dev.1)**&nbsp;&nbsp;•&nbsp;&nbsp;`dev`&nbsp;&nbsp;•&nbsp;&nbsp;6 patches total
 <details open>
 <summary>📦 Chessbook&nbsp;&nbsp;•&nbsp;&nbsp;1 patch</summary>
 <br>
@@ -22,6 +22,23 @@ Patch source for [Morphe](https://morphe.software), the patcher for Android apps
 | 💊&nbsp;Patch | 📜&nbsp;Description | ⚙️&nbsp;Options |
 |----------|----------------|-----------|
 | [Chessbook local gates](#chessbook-local-gates) | Remove local move admission/locks, skip optional onboarding account/link prompts and disable automatic OTA. Server auth/billing and explicit login remain unchanged. |  |
+
+</details>
+
+<details open>
+<summary>📦 Collegia&nbsp;&nbsp;•&nbsp;&nbsp;1 patch</summary>
+<br>
+
+**Package name:** `com.anonymousaliens.cu`
+
+**🎯 Supported versions:**
+
+| 16.046 |
+| :---: |
+
+| 💊&nbsp;Patch | 📜&nbsp;Description | ⚙️&nbsp;Options |
+|----------|----------------|-----------|
+| [Collegia remove ads](#collegia-remove-ads) | Removes the automatic fullscreen popup ads (interstitials and app open) and banner ads by failing the AdMob loads; opt-in rewarded ads keep working. Also passes the PairIP local installer check so the re-signed build starts without the license dialog. |  |
 
 </details>
 
