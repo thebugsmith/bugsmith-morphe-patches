@@ -1,6 +1,6 @@
 # Patches
 
-> Generated from `patches-list.json` — **v1.3.0** (`main`) · **6 patches** across **3 apps** · back to [README](README.md)
+> Generated from `patches-list.json` — **v1.4.0-dev.1** (`dev`) · **7 patches** across **4 apps** · back to [README](README.md)
 
 ---
 
@@ -21,6 +21,16 @@
 | Patch | Details |
 |---|---|
 | **Collegia remove ads** | Removes the automatic fullscreen popup ads (interstitials and app open) and banner ads by failing the AdMob loads; opt-in rewarded ads keep working. Also passes the PairIP local installer check so the re-signed build starts without the license dialog. |
+
+---
+
+## Imposter (com.sokak.imposter)
+
+**Supported versions:** `1.0.41`
+
+| Patch | Details |
+|---|---|
+| **Imposter full access** | Unlocks premium/full access by adding an active premium access level to the Adapty profile the app reads, and passes the PairIP local installer check so a patched build starts. |
 
 ---
 

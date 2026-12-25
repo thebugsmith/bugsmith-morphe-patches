@@ -1,3 +1,9 @@
+## [1.4.0-dev.1](https://github.com/thebugsmith/bugsmith-morphe-patches/compare/v1.3.0...v1.4.0-dev.1) (2026-12-25)
+
+### ✨ New Features
+
+* **imposter:** add full access patch ([05ef7de](https://github.com/thebugsmith/bugsmith-morphe-patches/commit/05ef7de8c5d056bb389dc80b1fc5fbbc19535718))
+
 ## [1.3.0](https://github.com/thebugsmith/bugsmith-morphe-patches/compare/v1.2.2...v1.3.0) (2026-12-25)
 
 ### ✨ New Features
