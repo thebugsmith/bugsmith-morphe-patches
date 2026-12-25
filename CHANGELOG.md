@@ -1,3 +1,9 @@
+## [1.3.0](https://github.com/thebugsmith/bugsmith-morphe-patches/compare/v1.2.2...v1.3.0) (2026-12-25)
+
+### ✨ New Features
+
+* **collegia:** add remove ads patch ([380ee96](https://github.com/thebugsmith/bugsmith-morphe-patches/commit/380ee96f5fa3350c7872afdad1563e7a3c4055fb))
+
 ## [1.2.2](https://github.com/thebugsmith/bugsmith-morphe-patches/compare/v1.2.1...v1.2.2) (2026-12-02)
 
 ### 🐛 Bug Fixes

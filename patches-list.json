@@ -1,6 +1,6 @@
 {
   "NOTE": "Do NOT manually edit this file. This file is automatically updated when semantic release (release.yml) runs. Manually editing this file can break your releases and break third party tools that use this file.",
-  "version": "1.2.2",
+  "version": "1.3.0",
   "patches": [
     {
       "name": "Chessbook local gates",
@@ -19,6 +19,33 @@
           "targets": [
             {
               "version": "1.3.54",
+              "versionCodes": null,
+              "isExperimental": false,
+              "minSdk": null,
+              "description": null
+            }
+          ]
+        }
+      ],
+      "options": []
+    },
+    {
+      "name": "Collegia remove ads",
+      "description": "Removes the automatic fullscreen popup ads (interstitials and app open) and banner ads by failing the AdMob loads; opt-in rewarded ads keep working. Also passes the PairIP local installer check so the re-signed build starts without the license dialog.",
+      "default": false,
+      "category": null,
+      "compatiblePackages": [
+        {
+          "packageName": "com.anonymousaliens.cu",
+          "name": "Collegia",
+          "description": null,
+          "apkFileType": "APKS",
+          "appIconColor": "#1B6EF3",
+          "signatures": null,
+          "formFactor": "MOBILE",
+          "targets": [
+            {
+              "version": "16.046",
               "versionCodes": null,
               "isExperimental": false,
               "minSdk": null,
